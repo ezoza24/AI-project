@@ -1,0 +1,150 @@
+/* ==========================
+   Общие стили
+   ========================== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(120deg, #fdfbfb 0%, #ebedee 100%);
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+.container {
+    max-width: 900px;
+    margin: 2rem auto;
+    background: #fff;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #2c3e50;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+h2 {
+    text-align: center;
+    color: #34495e;
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+/* ==========================
+   Секции
+   ========================== */
+.upload-section, 
+.ingredients-section, 
+.output-section {
+    margin-bottom: 2rem;
+    padding: 1rem;
+    border-radius: 10px;
+    background: #f9f9f9;
+    box-shadow: inset 0 2px 5px rgba(0,0,0,0.03);
+}
+
+/* ==========================
+   Кнопки
+   ========================== */
+button {
+    display: block;
+    margin: 1rem auto;
+    padding: 0.7rem 2rem;
+    font-size: 1rem;
+    cursor: pointer;
+    background: #27ae60;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+}
+
+button:hover {
+    background: #2ecc71;
+}
+
+/* ==========================
+   Видео и canvas
+   ========================== */
+#video {
+    display: block;
+    margin: 1rem auto;
+    width: 360px;
+    height: 270px;
+    border-radius: 10px;
+    border: 2px solid #ccc;
+    object-fit: cover;
+}
+
+#canvas {
+    display: none;
+}
+
+/* ==========================
+   Список ингредиентов
+   ========================== */
+#ingredientList {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.5rem;
+}
+
+#ingredientList div {
+    background: #ecf0f1;
+    padding: 0.3rem 0.5rem;
+    border-radius: 5px;
+}
+
+/* ==========================
+   Превью изображений
+   ========================== */
+#previewDiv img {
+    width: 100px;
+    height: auto;
+    margin: 0.3rem;
+    border-radius: 8px;
+    border: 2px solid #ddd;
+    object-fit: cover;
+}
+
+/* ==========================
+   Вывод рецепта
+   ========================== */
+/* ==========================
+   Вывод рецепта - подстраивается под содержимое
+   ========================== */
+.output-section pre {
+    background: #f0f0f0;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 1rem;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    white-space: pre-wrap;   /* перенос строк */
+    word-wrap: break-word;
+    overflow-y: auto;        /* добавляем вертикальный скролл при необходимости */
+    max-height: 70vh;        /* максимум 70% высоты окна, динамически подстраивается */
+    min-height: 150px;       /* минимум, чтобы не было слишком маленьким */
+    scroll-behavior: smooth;
+}
+
+/* ==========================
+   Адаптивность
+   ========================== */
+@media (max-width: 768px) {
+    #ingredientList {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #video {
+        width: 100%;
+        height: auto;
+    }
+
+    .container {
+        padding: 1rem;
+        margin: 1rem;
+    }
+}

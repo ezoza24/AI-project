@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Vegetable Recipe Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Vegetable Recipe Generator</h1>
+
+        <section class="upload-section">
+            <h2>Upload Images</h2>
+            <input type="file" id="imageUpload" multiple accept="image/*">
+            <button id="captureBtn">Take Picture</button>
+            <video id="video" autoplay></video>
+            <canvas id="canvas" hidden></canvas>
+        </section>
+
+        <section class="ingredients-section">
+            <h2>Select Ingredients</h2>
+            <div id="ingredientList">
+                <!-- JS will populate 15 ingredients checkboxes -->
+            </div>
+        </section>
+
+        <button id="generateBtn">Generate Recipe</button>
+
+        <section class="output-section">
+            <h2>Output</h2>
+            <pre id="output"></pre>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

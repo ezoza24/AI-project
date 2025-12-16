@@ -1,0 +1,7 @@
+torch==2.2.1
+torchvision==0.17.1
+torchaudio==2.2.1
+ultralytics==8.1.23
+transformers==4.35.2
+accelerate==0.23.0
+numpy>=1.25
